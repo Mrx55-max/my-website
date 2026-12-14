@@ -1,0 +1,38 @@
+   body {
+  direction: rtl;
+}
+#d0 {
+  background-color: yellowgreen;
+}
+#d1,
+#d2,
+#d3 {
+  background-color: aqua;
+  display: inline-block;
+  width: 100px;
+  height: 100px;
+  border: 2px solid red;
+}
+#dm0{
+    background-color: yellowgreen;
+}
+#dm1 , #dm2{
+    background-color: aqua  ;
+    display: inline-block;
+    width: 100px;
+    height: 100px;
+    border: 2px solid red;
+}
+#dm2{
+    width:92%;
+}
+#dmm0{
+  background-color: yellowgreen;
+}
+#dmm1 , #dmm2 , #dmm3{
+  background-color: aqua;
+  display: inline-block;
+  width: 100px;
+  height: 100px;
+  border: 2px solid red;
+}
